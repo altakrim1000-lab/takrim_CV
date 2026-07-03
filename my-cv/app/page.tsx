@@ -197,6 +197,25 @@ export default function Home() {
           <section className="flex-2 bg-white p-8">
             <div className="mb-8 border-b border-slate-200 pb-6">
               <h2 className="text-lg font-semibold uppercase tracking-wide text-slate-800">
+                About Me
+              </h2>
+              <p className="mt-3 text-sm leading-7 text-slate-700">
+                I started my web development journey by learning through Google
+                searches and free online resources. After six months of
+                self-learning, I enrolled in Programming Hero to build a stronger
+                foundation and improve my practical skills.
+              </p>
+              <p className="mt-4 text-sm leading-7 text-slate-700">
+                Since then, I have been continuously learning and working on
+                real-world projects to strengthen my knowledge of HTML, CSS,
+                JavaScript, React, and Next.js. I enjoy building responsive,
+                user-friendly applications and am always eager to learn new
+                technologies while improving my problem-solving skills.
+              </p>
+            </div>
+
+            <div className="mb-8 border-b border-slate-200 pb-6">
+              <h2 className="text-lg font-semibold uppercase tracking-wide text-slate-800">
                 Experience
               </h2>
               <div className="mt-3">
@@ -204,24 +223,34 @@ export default function Home() {
                   Frontend Developer Intern
                 </h3>
                 <p className="mt-1 text-sm text-slate-600">
-                  Building clean, modern and user-friendly interfaces for web
-                  projects.
+                  Developed clean, modern interfaces using Next.js and Tailwind
+                  CSS. Focused on responsive layouts, accessibility, and user
+                  experience across real web projects.
                 </p>
               </div>
             </div>
-
-          
-           
 
             <div>
               <h2 className="text-lg font-semibold uppercase tracking-wide text-slate-800">
                 Projects
               </h2>
-              <div className="mt-3">
-                <h3 className="font-semibold text-slate-900">Portfolio Website</h3>
-                <p className="mt-1 text-sm text-slate-600">
-                  Created a personal portfolio using Next.js and Tailwind CSS.
-                </p>
+              <div className="mt-3 space-y-4 text-sm text-slate-600">
+                <div>
+                  <h3 className="font-semibold text-slate-900">Portfolio Website</h3>
+                  <p className="mt-1">
+                    Built a personal portfolio using Next.js, Tailwind CSS, and
+                    responsive design to showcase skills, projects, and contact
+                    information.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-slate-900">Responsive Web App</h3>
+                  <p className="mt-1">
+                    Created a real-world web application to improve usability,
+                    interactivity, and front-end development workflow with React
+                    and clean component-based architecture.
+                  </p>
+                </div>
               </div>
             </div>
           </section>
